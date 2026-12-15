@@ -2,6 +2,8 @@ using DMRJtensor
 using TensorPACK
 #using QuadGK
 
+using OneDFT
+
 import DSP
 function convolve(x::Vector{W},vsmall::Vector{W}) where W <: Number
   res = DSP.conv(x,vsmall)
