@@ -1,7 +1,7 @@
 name = "OneDFT"
 uuid = "4fd83746-1211-40b3-a2b9-4ea1fb0da54a"
 authors = ["Thomas E. Baker"]
-version = "0.1"
+version = "0.1.0"
 
 [compat]
 julia = "1.12.0"
