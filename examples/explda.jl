@@ -1,6 +1,6 @@
 
 
-include("../oneDFT.jl")
+using OneDFT
 
 #              +------------+
 #>-------------| Parameters |-------------<
