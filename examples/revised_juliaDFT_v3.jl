@@ -1,6 +1,8 @@
 
 using DSP
 import LinearAlgebra
+
+using OneDFT
 #              +------------+
 #>-------------| Parameters |-------------<
 #              +------------+
