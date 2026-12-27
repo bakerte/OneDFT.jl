@@ -1,0 +1,9 @@
+[deps]
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+OneDFT = "4fd83746-1211-40b3-a2b9-4ea1fb0da54a"
+
+[sources]
+OneDFT = {path = ".."}
+
+[compat]
+Documenter = "1"
